@@ -1,0 +1,3 @@
+# Checky Wiki
+
+## 🚀 Trouble Shooting
