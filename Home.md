@@ -1,4 +1,7 @@
 # Checky Wiki
 
 ## 🚀 Trouble Shooting
-[무한 가로 스크롤](https://github.com/cherrishRed/checky/wiki/무한-가로-스크롤)
+[다른 EvnetManager를 사용해 생기는 이슈](https://github.com/cherrishRed/checky/wiki/다른-EvnetManager를-사용해-생기는-이슈)
+[minicalendar 구현](https://github.com/cherrishRed/checky/wiki/minicalendar-구현)
+[Modal dismiss한후 화면에 데이터 reload](https://github.com/cherrishRed/checky/wiki/Modal-dismiss한후-화면에-데이터-reload)
+
